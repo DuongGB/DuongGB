@@ -1,13 +1,32 @@
-# 👨‍💻 Duong Nguyen (Nguyen Tan Thai Duong)
+<h1 align="center">Hi, I’m Duong Nguyen 👋</h1>
 
-### 🚀 Java Backend Engineer | AI-Integrated Software Engineer | FullStack Developer
+<p align="center">
+  <strong>Java Backend Engineer</strong> · Full-stack development · AI integration<br>
+  Ho Chi Minh City, Vietnam · 🟢 Open to opportunities
+</p>
 
-![Portfolio](https://img.shields.io/badge/Portfolio-devduong.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white)![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)![Phone](https://img.shields.io/badge/Phone-\(+84\)%20356.309.561-10B981?style=for-the-badge&logo=whatsapp&logoColor=white)![Status](https://img.shields.io/badge/Status-Open%20for%20Opportunities-brightgreen?style=flat-square)![Education](https://img.shields.io/badge/Education-IUH%20Software%20Engineering-blue?style=flat-square)![GPA](https://img.shields.io/badge/GPA-3.22%20%2F%204.0-yellow?style=flat-square)![Scholarship](https://img.shields.io/badge/Merit%20Scholarships-30%25%20%26%2070%25-orange?style=flat-square)![TOEIC](https://img.shields.io/badge/English-TOEIC%20695-purple?style=flat-square)![Location](https://img.shields.io/badge/Location-Ho%20Chi%20Minh%20City%2C%20VN-informational?style=flat-square)🎯 Executive Summary & Engineering Mindset
+<p align="center">
+  <a href="https://devduong.vercel.app"><strong>Portfolio ↗</strong></a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Featured projects</a> &nbsp;·&nbsp;
+  <a href="#work-experience">Work experience</a>
+</p>
 
-Software Engineering graduate from **Industrial University of Ho Chi Minh City (IUH)** with nearly one year of intensive, production-grade experience specializing in **Java & Spring Boot backend ecosystems**, distributed **Microservices architectures**, event-driven workflows, and practical **AI integration**.
+I build backend services with **Java and Spring Boot**. At **FPT Software**, I used Kafka to coordinate work across laboratory services. At **Techzen**, I built HR dashboards and used AI to automate workforce summaries.
 
-- 🏛️ **Architecture & Standards:** Strong commitment to **Clean Architecture, SOLID, DRY, and KISS principles**. Proficient in architecting RESTful APIs, securing distributed services with Spring Security & OAuth2/JWT, and designing resilient relational & NoSQL data schemas with ACID integrity and query optimization (Index tuning, N+1 query elimination).
-- ⚙️ **Distributed Systems & Scalability:** Practical experience building high-throughput, event-driven pipelines using **Apache Kafka**, low-latency multi-tier caching with **Redis**, and bidirectional real-time communication via **WebSocket & STOMP**.
+In my [Sports Center](https://github.com/DuongGB/sports-center) project, I used **WebSocket and STOMP** to update check-ins in real time as staff scanned QR tickets.
+
+<details>
+<summary><strong>Education &amp; contact</strong></summary>
+
+**Nguyen Tan Thai Duong** · +84 356 309 561
+
+Software Engineering graduate of **Industrial University of Ho Chi Minh City (IUH)**
+
+- GPA of 3.22/4.0
+- Merit scholarships of 30% and 70%
+- TOEIC score of 695
+
+</details>
 
 ---
 
@@ -15,29 +34,31 @@ Software Engineering graduate from **Industrial University of Ho Chi Minh City (
 
 ### ☕ Core Backend & Distributed Systems
 
-![](https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,redis,kafka,rabbitmq)- **Languages & Frameworks:** Java 21, Spring Boot 3.x / 4, Spring Data JPA, Spring Security, Spring MVC.
+![](https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,mongodb,redis,kafka,rabbitmq)
 
-
+- **Languages & Frameworks:** Java 21, Spring Boot 3.x / 4, Spring Data JPA, Spring Security, Spring MVC.
 - **Security & Identity:** OAuth2, JWT, AWS Cognito, Role-Based Access Control (RBAC).
 - **Event Streaming & Real-time:** Apache Kafka, RabbitMQ, WebSocket / SockJS / STOMP, Socket.IO.
 - **Databases & Storage:** PostgreSQL, MySQL, MariaDB, MongoDB, Redis Cache, MinIO (S3-compatible).
 
 ### ☁️ Cloud, DevOps & Observability
 
-![](https://skillicons.dev/icons?i=aws,docker,prometheus,grafana,git,github,postman)- **Cloud Infrastructure:** AWS (EC2, S3, Cognito, OpenSearch, Bedrock, CloudWatch, Route 53), Render, Vercel.
+![](https://skillicons.dev/icons?i=aws,docker,prometheus,grafana,git,github,postman)
 
-
+- **Cloud Infrastructure:** AWS (EC2, S3, Cognito, OpenSearch, Bedrock, CloudWatch, Route 53), Render, Vercel.
 - **Containerization & CI/CD:** Docker, Docker Compose, GitHub Actions.
 - **Observability & Metrics:** Prometheus, Grafana, AWS CloudWatch, Slack Alert Webhooks.
 - **Database Migrations & Tooling:** Flyway, Liquibase, Playwright, MailHog, Apache POI.
 
 ### 🌐 Frontend & User Interfaces
 
-![](https://skillicons.dev/icons?i=react,ts,js,tailwind,redux,vite,vue,bootstrap)- React 19, TypeScript, Vite, Tailwind CSS, TanStack Query, Redux Toolkit, Vue.js, Chart.js, i18next.
+![](https://skillicons.dev/icons?i=react,ts,js,tailwind,redux,vite,vue,bootstrap)
+
+- React 19, TypeScript, Vite, Tailwind CSS, TanStack Query, Redux Toolkit, Vue.js, Chart.js, i18next.
 
 ---
 
-## 💼 Work Experience Highlights
+## Work experience
 
 ### 🏢 Intern Java Developer | **FPT Software HCM** *(Sep 2025 – Dec 2025)*
 
@@ -60,7 +81,7 @@ Software Engineering graduate from **Industrial University of Ho Chi Minh City (
 
 ---
 
-## 🚀 Featured Production & Open-Source Projects
+## Featured projects
 
 | Project | Architecture & Tech Stack | Key Architectural Features & Business Impact | Source Code |
 | --- | --- | --- | --- |
